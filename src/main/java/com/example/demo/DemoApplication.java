@@ -1,5 +1,12 @@
 package com.example.demo;
 
+/**
+ * Migrated to Java 23 by Java Migration Accelerator
+ * Original location: DemoApplication.java
+ * Package: com.example.demo
+ */
+
+
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 

@@ -1,4 +1,11 @@
-package com.example.demo.dto;
+package com.example.demo;
+
+/**
+ * Migrated to Java 23 by Java Migration Accelerator
+ * Original location: StudentDTO.java
+ * Package: com.example.demo
+ */
+
 
 public class StudentDTO {
 

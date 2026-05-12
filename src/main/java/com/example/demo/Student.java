@@ -1,4 +1,11 @@
-package com.example.demo.entity;
+package com.example.demo;
+
+/**
+ * Migrated to Java 23 by Java Migration Accelerator
+ * Original location: Student.java
+ * Package: com.example.demo
+ */
+
 
 import jakarta.persistence.*;
 

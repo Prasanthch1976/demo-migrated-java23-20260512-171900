@@ -1,4 +1,11 @@
-package com.example.demo.service.implementation;
+package com.example.demo;
+
+/**
+ * Migrated to Java 23 by Java Migration Accelerator
+ * Original location: StudentServiceImpl.java
+ * Package: com.example.demo
+ */
+
 
 import com.example.demo.entity.Student;
 import com.example.demo.repository.StudentRepository;
